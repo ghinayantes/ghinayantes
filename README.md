@@ -4,6 +4,8 @@ I'm currently studying Informatics at Institut Teknologi Bandung, with an intere
 I enjoy understanding how things work and turning ideas into well-crafted software. More of my work is on my [personal website](https://ghina-portofolio.vercel.app).
 
 ## Projects
+- GroUp - Next.js 16, TypeScript, Supabase, WhatsApp Cloud API, AI SDK <br>
+Built [GroUp](https://github.com/ghinayantes/GroUp) a group-buying platform that pools small food businesses' orders into batches to unlock tiered wholesale prices, with ordering via web or WhatsApp, AI fair-price checks, and supplier trust cards.
 - Personal Portfolio - Next.js 16, React 19, TypeScript, Tailwind CSS <br>
 Built [Personal Portfolio](https://github.com/ghinayantes/portofolio) an interactive developer portfolio showcasing my projects, experience, and skills.
 - SaveBite - Next.js, FastAPI, PostgreSQL, Software Engineering <br>
