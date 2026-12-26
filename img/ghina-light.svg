@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200" role="img">
+<title>Ghina</title>
+<style>.l{fill:none;stroke:#1b1d22;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}.a{stroke:#2f4bff}.p{fill:#f3f4f6}.d{fill:#2f4bff}.dot{animation:dot 4s ease-in-out infinite}@keyframes dot{0%,60%,100%{transform:none}30%{transform:translateY(-16px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="l" style="stroke-width:7">
+<path d="M152 66A48 48 0 1 0 164 100H120"/><path d="M292 52V148M372 52V148M292 100H372"/><path d="M500 92V148"/><path d="M628 148V52L708 148V52"/><path d="M836 148L884 52L932 148"/></g>
+<circle class="d dot" cx="500" cy="60" r="9"/>
+</svg>

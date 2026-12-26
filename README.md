@@ -1,32 +1,61 @@
-# Hi, I'm Ghina
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/ghina-dark.svg"><img src="./img/ghina-light.svg" width="70%" alt="Ghina"></picture></p>
 
-I'm currently studying Informatics at Institut Teknologi Bandung, with an interest in software engineering, data science, and AI.  
-I enjoy understanding how things work and turning ideas into well-crafted software. More of my work is on my [personal website](https://ghina-portofolio.vercel.app).
+Hi, I'm **Ghina**. I got into computers because I kept wondering how the games I played as a kid were made. Now I study Informatics at ITB, and I still learn the same way: I pick something I don't understand, build it, and keep going until it works. I've failed at plenty of things on the way here, so a bad first try doesn't scare me. These days I'm mostly into software engineering, and I'm exploring data and AI on the side. What I want is to make things that people find useful. If you're curious about me, feel free to snoop around [my website](https://ghina-portofolio.vercel.app).
+
+[Website](https://ghina-portofolio.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ghina-emelia-yantes-3162592a7/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/ghinayantes/) &nbsp;·&nbsp; [Curriculum Vitae](https://drive.google.com/file/d/1b031gqgm-8JXPF7uQemDKuvI2DASqX1O/view?usp=sharing)
 
 ## Projects
-- GroUp - Next.js 16, TypeScript, Supabase, WhatsApp Cloud API, AI SDK <br>
-Built [GroUp](https://github.com/ghinayantes/GroUp) a group-buying platform that pools small food businesses' orders into batches to unlock tiered wholesale prices, with ordering via web or WhatsApp, AI fair-price checks, and supplier trust cards. **Top 14 National, Top 7 Semifinal @LOGICODIX 2026**
-- Personal Portfolio - Next.js 16, React 19, TypeScript, Tailwind CSS <br>
-Built [Personal Portfolio](https://github.com/ghinayantes/portofolio) an interactive developer portfolio showcasing my projects, experience, and skills.
-- SaveBite - Next.js, FastAPI, PostgreSQL, Software Engineering <br>
-Designed [SaveBite](https://github.com/ghinayantes/SaveBite) a gamified web app that connects campus canteen sellers with students to sell surplus food at discounted prices, with points and rewards to build waste-reducing habits.
-- EigenTsar: IniMukaSiapa - Python, FastAPI, NumPy, React, TypeScript, Docker <br>
-Built [EigenTsar](https://github.com/ghinayantes/algeo26-tb2-IniMukaSiapa) a face recognition web app based on Eigenfaces, with custom PCA and SVD implementations, photo or webcam input, background model retraining, and an eigenfaces gallery with face reconstruction.
-- RotorVision - Python, OpenCV, NumPy, Computer Vision <br>
-Building [RotorVision](https://github.com/ghinayantes/RotorVision) a real-time webcam edge and quadrilateral detector with switchable grayscale and per-channel Sobel methods, an adjustable threshold, and live processing-time display.
-- algeo26-tb1-Padang - Java, JavaFX, Maven, Linear Algebra <br>
-Built [Linear Algebra Calculator](https://github.com/ghinayantes/algeo26-tb1-Padang) a GUI and CLI calculator for solving linear systems (Gauss, Gauss-Jordan, inverse, Cramer), determinants, matrix inverses, polynomial interpolation, and natural cubic spline interpolation and regression, with step-by-step output and plotting.
-- Notiown - C, Custom ADTs, Data Structures, CLI <br>
-Built [Notiown](https://github.com/ghinayantes/if2110-Notiown) a Notion-inspired terminal journal with nested pages, text and checklist blocks, tags, backlinks, Trie-based prefix search, BFS link paths, undo/redo, and encrypted storage.
-- sOS - C, x86 Assembly, EXT2, Paging, Process Scheduling <br>
-Built [sOS](https://github.com/ghinayantes/sOS) a 32-bit x86 operating system running on QEMU, with an EXT2 file system, demand paging with swap, user mode and system calls, round-robin process scheduling, and an interactive shell with pipes, tab completion, and command history. It also runs user programs such as Snake and a 30 FPS Bad Apple!! player.
-- AlproShell - C, Data Structures, CLI <br>
-Built [AlproShell](https://github.com/ghinayantes/if1210-tubes-2026-k01-l-aLproShell) a terminal-based web browser and search engine simulator with tab and history management.
-- UNI - GNU Prolog, Logic Programming, Game Engine <br>
-Built [UNI](https://github.com/ghinayantes/IF1221_G08_InfokanMabarEpEp) a multiplayer text-based UNO card game engine with custom mechanics and 2v2 tournaments.
 
-## Connect
-[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=vercel&logoColor=white)](https://ghina-portofolio.vercel.app)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghina-emelia-yantes-3162592a7/)&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ghinayantes/)&nbsp;
-[![Curriculum Vitae](https://img.shields.io/badge/Curriculum_Vitae-1a1a2e?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1b031gqgm-8JXPF7uQemDKuvI2DASqX1O/view?usp=sharing)
+<a href="https://github.com/ghinayantes/GroUp"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/group-card-dark.svg"><img src="./img/group-card-light.svg" width="33.3%" alt="GroUp, Top 7 Semifinal at LOGICODIX 2026"></picture></a><a href="https://github.com/ghinayantes/SaveBite"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/savebite-dark.svg"><img src="./img/savebite-light.svg" width="33.3%" alt="SaveBite"></picture></a><a href="https://github.com/ghinayantes/sOS"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/sos-dark.svg"><img src="./img/sos-light.svg" width="33.3%" alt="sOS"></picture></a><br>
+<a href="https://github.com/ghinayantes/algeo26-tb2-IniMukaSiapa"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/eigentsar-dark.svg"><img src="./img/eigentsar-light.svg" width="33.3%" alt="EigenTsar"></picture></a><a href="https://github.com/ghinayantes/algeo26-tb1-Padang"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/linear-algebra-dark.svg"><img src="./img/linear-algebra-light.svg" width="33.3%" alt="Linear Algebra Calculator"></picture></a><a href="https://github.com/ghinayantes/RotorVision"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/rotorvision-dark.svg"><img src="./img/rotorvision-light.svg" width="33.3%" alt="RotorVision"></picture></a><br>
+<a href="https://github.com/ghinayantes/if2110-Notiown"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/notiown-dark.svg"><img src="./img/notiown-light.svg" width="33.3%" alt="Notiown"></picture></a><a href="https://github.com/ghinayantes/IF1221_G08_InfokanMabarEpEp"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/uni-dark.svg"><img src="./img/uni-light.svg" width="33.3%" alt="UNI"></picture></a><a href="https://github.com/ghinayantes/aLproShell"><picture><source media="(prefers-color-scheme: dark)" srcset="./img/alproshell-dark.svg"><img src="./img/alproshell-light.svg" width="33.3%" alt="AlproShell"></picture></a>
+
+<details>
+<summary>Project details</summary>
+<br>
+
+**[GroUp](https://github.com/ghinayantes/GroUp)**<br>
+Group-buying platform that pools small food businesses' orders into batches to unlock tiered wholesale prices. Supports ordering via web or WhatsApp, AI fair-price checks against market data, and supplier trust cards. **Top 7 Semifinal, Top 14 National at LOGICODIX 2026.**<br>
+<sub>Next.js, TypeScript, Supabase, WhatsApp Cloud API, AI SDK</sub>
+
+**[SaveBite](https://github.com/ghinayantes/SaveBite)**<br>
+Marketplace for surplus campus canteen food at discounted prices, with catalog search, price filters, and a points and rewards system that encourages students to cut food waste.<br>
+<sub>Next.js, TypeScript, FastAPI, SQLite</sub>
+
+**[sOS](https://github.com/ghinayantes/sOS)**<br>
+32-bit x86 operating system with an EXT2 file system, demand paging with swap, user mode, system calls, and round-robin scheduling. Its shell supports pipes, tab completion, and command history, and runs programs such as Snake and a 30 FPS Bad Apple!! player.<br>
+<sub>C, x86 Assembly, QEMU</sub>
+
+**[EigenTsar](https://github.com/ghinayantes/algeo26-tb2-IniMukaSiapa)**<br>
+Face recognition web app based on Eigenfaces, with custom PCA and SVD implementations. Accepts photo or webcam input, retrains the model in the background, and visualizes eigenfaces and face reconstructions.<br>
+<sub>Python, FastAPI, NumPy, React, TypeScript, Docker</sub>
+
+**[Linear Algebra Calculator](https://github.com/ghinayantes/algeo26-tb1-Padang)**<br>
+Desktop and CLI calculator for linear systems (Gauss, Gauss-Jordan, inverse, Cramer), determinants, matrix inverses, polynomial interpolation, and cubic spline interpolation and regression, with step-by-step solutions and plots.<br>
+<sub>Java, JavaFX, Maven</sub>
+
+**[RotorVision](https://github.com/ghinayantes/RotorVision)**<br>
+Real-time color edge detector based on geometric algebra rotors, benchmarked against grayscale and per-channel Sobel. Detects quadrilaterals from a webcam feed and rectifies them with a homography.<br>
+<sub>Python, OpenCV, NumPy, Flask</sub>
+
+**[Notiown](https://github.com/ghinayantes/if2110-Notiown)**<br>
+Notion-inspired terminal journal built on custom abstract data types. Features nested pages, text and checklist blocks, tags, backlinks, trie-based prefix search, BFS link paths, undo/redo, and encrypted storage.<br>
+<sub>C</sub>
+
+**[Portfolio](https://github.com/ghinayantes/portofolio)**<br>
+Bilingual personal website presenting my projects, experience, and skills, statically generated in English and Indonesian.<br>
+<sub>Next.js, React, TypeScript, Tailwind CSS</sub>
+
+**[UNI](https://github.com/ghinayantes/IF1221_G08_InfokanMabarEpEp)**<br>
+Text-based UNO engine for two to four players, with Wild Draw Four challenges, custom cards, random events, save and load, and a 2v2 tournament mode.<br>
+<sub>GNU Prolog</sub>
+
+**[AlproShell](https://github.com/ghinayantes/aLproShell)**<br>
+Terminal web browser and search engine simulator with tab management, browsing history, and a queue-based download manager.<br>
+<sub>C</sub>
+
+</details>
+
+## Tech stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./img/stack-fields-dark.svg"><img src="./img/stack-fields-light.svg" width="100%" alt="Software engineering: TypeScript, JavaScript, Java, Next.js, React, Tailwind, FastAPI, Supabase. Data and AI: Python, NumPy, OpenCV, AI SDK. Systems: C, Assembly, QEMU. Tools: Git, Docker, Figma"></picture>
