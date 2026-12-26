@@ -1,7 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/portrait-dark.svg">
-  <img align="left" width="36%" alt="ASCII portrait of Ghina" src="./assets/profile/portrait-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/face-dark.svg">
+  <img align="left" width="26.5%" alt="ASCII portrait of Ghina" src="./assets/profile/face-light.svg">
 </picture>
+
+<br>
 
 Hi, I'm **Ghina**. I got into computers because I kept wondering how the games I played as a kid were made. Now I study Informatics at ITB, and I still learn the same way: I pick something I don't understand, build it, and keep going until it works. I've failed at plenty of things on the way here, so a bad first try doesn't scare me. These days I'm mostly into software engineering, and I'm exploring data and AI on the side. What I want is to make things that people find useful. If you're curious about me, feel free to snoop around [my website](https://ghina-portofolio.vercel.app).
 
