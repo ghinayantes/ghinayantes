@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/wave-header-dark.svg"><img src="./assets/home/wave-header-light.svg" width="100%" alt=""></picture>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/home/face-dark.svg">
   <img align="left" width="31%" alt="ASCII portrait of Ghina" src="./assets/home/face-light.svg">
@@ -69,3 +71,5 @@ Terminal web browser and search engine simulator with tab management, browsing h
 ## Tech stack
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/stack-dark.svg"><img src="./assets/home/stack-light.svg" width="100%" alt="Software engineering: TypeScript, JavaScript, Java, Next.js, React, Tailwind, FastAPI, Supabase. Data and AI: Python, NumPy, OpenCV, AI SDK. Systems: C, Assembly, QEMU. Tools: Git, Docker, Figma"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/wave-footer-dark.svg"><img src="./assets/home/wave-footer-light.svg" width="100%" alt=""></picture>
