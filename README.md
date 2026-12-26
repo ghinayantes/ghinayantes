@@ -5,7 +5,12 @@
 
 Hi, I'm **Ghina**. I got into computers because I kept wondering how the games I played as a kid were made. Now I study Informatics at ITB, and I still learn the same way: I pick something I don't understand, build it, and keep going until it works. I've failed at plenty of things on the way here, so a bad first try doesn't scare me. These days I'm mostly into software engineering, and I'm exploring data and AI on the side. What I want is to make things that people find useful. If you're curious about me, feel free to snoop around [my website](https://ghina-portofolio.vercel.app).
 
-[Website](https://ghina-portofolio.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ghina-emelia-yantes-3162592a7/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/ghinayantes/) &nbsp;·&nbsp; [Curriculum Vitae](https://drive.google.com/file/d/1b031gqgm-8JXPF7uQemDKuvI2DASqX1O/view?usp=sharing)
+<p>
+<a href="https://ghina-portofolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/link-web-dark.svg"><img src="./assets/home/link-web-light.svg" width="17" align="absmiddle" alt=""></picture></a>&nbsp;<a href="https://ghina-portofolio.vercel.app">Website</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/ghina-emelia-yantes-3162592a7/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/link-linkedin-dark.svg"><img src="./assets/home/link-linkedin-light.svg" width="17" align="absmiddle" alt=""></picture></a>&nbsp;<a href="https://www.linkedin.com/in/ghina-emelia-yantes-3162592a7/">LinkedIn</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/ghinayantes/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/link-instagram-dark.svg"><img src="./assets/home/link-instagram-light.svg" width="17" align="absmiddle" alt=""></picture></a>&nbsp;<a href="https://www.instagram.com/ghinayantes/">Instagram</a> &nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://drive.google.com/file/d/1b031gqgm-8JXPF7uQemDKuvI2DASqX1O/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/home/link-cv-dark.svg"><img src="./assets/home/link-cv-light.svg" width="17" align="absmiddle" alt=""></picture></a>&nbsp;<a href="https://drive.google.com/file/d/1b031gqgm-8JXPF7uQemDKuvI2DASqX1O/view?usp=sharing">Curriculum&nbsp;Vitae</a>
+</p>
 
 <br clear="left">
 
