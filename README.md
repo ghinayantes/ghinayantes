@@ -1,8 +1,13 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/profile/ghina-dark.svg"><img src="./assets/profile/ghina-light.svg" width="70%" alt="Ghina"></picture></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/portrait-dark.svg">
+  <img align="left" width="36%" alt="ASCII portrait of Ghina" src="./assets/profile/portrait-light.svg">
+</picture>
 
 Hi, I'm **Ghina**. I got into computers because I kept wondering how the games I played as a kid were made. Now I study Informatics at ITB, and I still learn the same way: I pick something I don't understand, build it, and keep going until it works. I've failed at plenty of things on the way here, so a bad first try doesn't scare me. These days I'm mostly into software engineering, and I'm exploring data and AI on the side. What I want is to make things that people find useful. If you're curious about me, feel free to snoop around [my website](https://ghina-portofolio.vercel.app).
 
 [Website](https://ghina-portofolio.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ghina-emelia-yantes-3162592a7/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/ghinayantes/) &nbsp;·&nbsp; [Curriculum Vitae](https://drive.google.com/file/d/1b031gqgm-8JXPF7uQemDKuvI2DASqX1O/view?usp=sharing)
+
+<br clear="left">
 
 ## Projects
 
